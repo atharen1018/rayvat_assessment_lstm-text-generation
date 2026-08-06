@@ -11,3 +11,38 @@
 # Objective:
 # Build an LSTM-based text generator using Shakespeare's dataset.
 # ============================================================
+
+
+# LSTM Text Generation
+
+## Overview
+
+This project implements an LSTM-based text generator using Shakespeare's works.
+
+## Features
+
+- Data preprocessing
+- Tokenization
+- Sequence generation
+- LSTM model
+- Text generation
+
+## Dataset
+
+Shakespeare dataset:
+https://storage.googleapis.com/download.tensorflow.org/data/shakespeare.txt
+
+## Technologies Used
+
+- Python
+- TensorFlow
+- Keras
+- NumPy
+
+## Model Architecture
+
+Embedding → LSTM → Dropout → LSTM → Dense (Softmax)
+
+## Usage
+
+Open the notebook in Google Colab and run all cells.
